@@ -181,3 +181,12 @@ The global HR Business Process Outsourcing (HR BPO / HRO) market is estimated at
 - **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com)** and **[Chatwoot (`chatwoot/chatwoot`)](https://github.com)** for omnichannel employee live-chat and ticketing portals tied directly to HRIS records.
 
 - **[OpenFisca (`openfisca/openfisca-core`)](https://github.com)** for modeling multi-country income tax, social security, and labor-law entitlements as versioned, testable Python packages.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-HR-Business-Process-Outsourcing&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-HR-Business-Process-Outsourcing_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-HR-Business-Process-Outsourcing_growth.svg">
+  </picture>
+</a>
